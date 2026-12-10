@@ -1,0 +1,20 @@
+{
+  "name": "flit_core",
+  "package": "flit_core",
+  "version": "1.0.0",
+  "title": "مكتبة flit_core للغة APL",
+  "description": "مكتبة flit_core للغة APL. كلمات عربية للغة APL تلف حزمة flit_core.",
+  "entry": "flit_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flit_core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flit_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flit_core"
+}
